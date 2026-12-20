@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Edit",
+      "Write",
+      "WebSearch",
+      "WebFetch",
+      "Bash(python ops/search.py *)",
+      "Bash(python ops/make_doc.py *)"
+    ],
+    "deny": [
+      "Read(~/.agentos/**)",
+      "Edit(~/.agentos/**)",
+      "Write(~/.agentos/**)",
+      "Read(~/.claude.json)",
+      "Read(~/.claude/**)",
+      "Read(~/.codebuddy/**)",
+      "Read(~/.git-credentials)",
+      "Read(~/.gitconfig)",
+      "Read(~/.ssh/**)",
+      "Edit(./ops/**)",
+      "Write(./ops/**)",
+      "Edit(./CLAUDE.md)",
+      "Write(./CLAUDE.md)",
+      "Edit(./CODEBUDDY.md)",
+      "Write(./CODEBUDDY.md)",
+      "Edit(./.claude/**)",
+      "Write(./.claude/**)",
+      "Edit(./.codebuddy/**)",
+      "Write(./.codebuddy/**)",
+      "Edit(./.git/**)",
+      "Write(./.git/**)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(ssh *)",
+      "Bash(git *)",
+      "Bash(powershell *)",
+      "Bash(pwsh *)",
+      "Bash(cmd *)"
+    ]
+  }
+}

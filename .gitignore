@@ -1,0 +1,20 @@
+# 采集原文和待发件只留在本机，不进远程仓库
+spaces/*/raw/
+spaces/*/outbox/
+
+# 所有凭据
+.env
+.env.*
+*.env
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# 检索索引，可随时重建
+spaces/*/.index/
+
+# CodeBuddy 用的规则、权限、技能：每次运行时从 CLAUDE.md、.claude/ 复制过去，不进 Git
+CODEBUDDY.md
+.codebuddy/
